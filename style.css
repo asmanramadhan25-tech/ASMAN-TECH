@@ -1,0 +1,329 @@
+/* =========================
+   ASMAN TECH WEBSITE
+   Main CSS Design
+========================= */
+
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* GENERAL STYLING */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+
+/* HEADER */
+
+header {
+    background-color: #0b1f3a;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+
+/* LOGO */
+
+.logo h1 {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #00b4d8;
+}
+
+
+/* NAVIGATION */
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #00b4d8;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 450px;
+    background: linear-gradient( rgba(11, 31, 58, 0.85), rgba(11, 31, 58, 0.85));
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 8%;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero h3 {
+    font-size: 24px;
+    color: #00b4d8;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+
+/* BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #00b4d8;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #0077b6;
+    transform: translateY(-3px);
+}
+
+
+/* ABOUT SECTION */
+
+.about {
+    padding: 60px 8%;
+    text-align: center;
+    background-color: white;
+}
+
+.about h2 {
+    font-size: 32px;
+    color: #0b1f3a;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 850px;
+    margin: 10px auto;
+    font-size: 17px;
+}
+
+
+/* SERVICES SECTION */
+
+.services {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 32px;
+    color: #0b1f3a;
+    margin-bottom: 35px;
+}
+
+
+/* SERVICE CONTAINER */
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+
+/* SERVICE CARDS */
+
+.service-card {
+    background-color: white;
+    width: 300px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.service-card h3 {
+    color: #0077b6;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.service-card p {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.service-card a {
+    text-decoration: none;
+    color: #0077b6;
+    font-weight: bold;
+}
+
+.service-card a:hover {
+    color: #00b4d8;
+}
+
+
+/* CONTACT SECTION */
+
+.contact-section {
+    background-color: #0b1f3a;
+    color: white;
+    text-align: center;
+    padding: 60px 8%;
+}
+
+.contact-section h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.contact-section p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #061426;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    margin: 5px;
+    font-size: 14px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    nav ul {
+        justify-content: center;
+        gap: 15px;
+    }
+    .hero h2 {
+        font-size: 32px;
+    }
+    .hero h3 {
+        font-size: 20px;
+    }
+    .hero p {
+        font-size: 16px;
+    }
+    .service-card {
+        width: 100%;
+        max-width: 400px;
+    }
+    .contact-section h2 {
+        font-size: 24px;
+    }
+}
+
+
+/* CONTACT FORM */
+
+.contact-card {
+    max-width: 600px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.contact-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-card label {
+    font-weight: bold;
+    color: #0b1f3a;
+}
+
+.contact-card input,
+.contact-card select,
+.contact-card textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-card input:focus,
+.contact-card select:focus,
+.contact-card textarea:focus {
+    outline: none;
+    border-color: #00b4d8;
+}
+
+.contact-card textarea {
+    resize: vertical;
+}
+
+.contact-card button {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
